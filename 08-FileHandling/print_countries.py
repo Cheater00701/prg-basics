@@ -2,5 +2,6 @@
 # Reads from file, line by line
 #
 with open('countries.txt', 'r') as file:
-    for line in file:
+    k = file.read()
+    for line in k:
         print(line, end="")
